@@ -6,7 +6,7 @@
 
 A deterministic, offline, standard-library-only Python program that writes
 one funny Monday-morning excuse line (160 characters or fewer) to
-`/output/entry.txt`.
+`/output/entry.txt`. The alarm takes the blame; Monday starts without me.
 
 Run it with:
 
